@@ -17,3 +17,4 @@ jobs:
         dst_token: ${{ secrets.GITEE_TOKEN }}
         account_type: user
         force_update: true
+        static_list: "stanford_2026_cs336_assignment1"
