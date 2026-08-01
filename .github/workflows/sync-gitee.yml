@@ -1,0 +1,19 @@
+name: Sync to Gitee
+
+on:
+  push:
+    branches: [ main ] # Change to 'master' if that is your default branch
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+    - name: Mirror the GitHub organization repos to Gitee.
+      uses: Yikun/hub-mirror-action@master
+      with:
+        src: github/zhangwbhi
+        dst: gitee/zhangwbhi
+        dst_key: "" # You can leave this blank if using a token
+        dst_token: ${{ secrets.GITEE_TOKEN }}
+        account_type: user
+        force_update: true
