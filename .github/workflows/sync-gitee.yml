@@ -13,7 +13,7 @@ jobs:
       with:
         src: github/zhangwbhi
         dst: gitee/zhangwbhi
-        dst_key: "" # You can leave this blank if using a token
+        dst_key: ${{ secrets.GITEE_PRIVATE_KEY }}
         dst_token: ${{ secrets.GITEE_TOKEN }}
         account_type: user
         force_update: true
